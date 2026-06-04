@@ -1,0 +1,188 @@
+/* 🌟 BASE */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #dff5e1;
+    text-align: center;
+}
+
+/* 🌱 MENU */
+#menu {
+    padding: 60px 20px;
+}
+
+#menu h1 {
+    font-size: 50px;
+    color: #2e7d32;
+}
+
+#menu p {
+    font-size: 18px;
+    color: #444;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+#menu button {
+    background: #4da6ff;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 12px;
+    font-size: 18px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#menu button:hover {
+    background: #1e88e5;
+    transform: scale(1.05);
+}
+
+/* 🗺️ MAPA */
+#jogo {
+    display: none;
+    padding: 20px;
+}
+
+#painel {
+    background: white;
+    display: inline-block;
+    padding: 15px 25px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+#painel p {
+    margin: 5px 0;
+}
+
+.mapa {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.area {
+    width: 130px;
+    height: 130px;
+    background: white;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.area:hover {
+    transform: scale(1.1);
+    background: #e8f5e9;
+}
+
+/* 🎮 TELAS */
+.telaQuiz {
+    display: none;
+    min-height: 100vh;
+    padding: 40px;
+    color: white;
+    animation: aparecer 0.5s ease;
+}
+
+/* 🌱 PLANTAÇÃO */
+#plantacaoTela {
+    background-image: url("https://images.pexels.com/photos/5620667/pexels-photo-5620667.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* 🐄 ANIMAIS */
+#animaisTela {
+    background-image: url("https://images.pexels.com/photos/31087688/pexels-photo-31087688.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* 🏪 LOJA */
+#lojaTela {
+    background-image: url("https://images.pexels.com/photos/7501440/pexels-photo-7501440.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* 📦 INVENTÁRIO */
+#inventarioTela {
+    background-image: url("https://images.pexels.com/photos/16680725/pexels-photo-16680725.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* 🧠 CAIXA */
+.caixa {
+    background: rgba(0,0,0,0.65);
+    padding: 25px;
+    border-radius: 15px;
+    max-width: 600px;
+    margin: auto;
+}
+
+.resposta {
+    display: block;
+    width: 100%;
+    margin: 10px auto;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.correto {
+    background: #4CAF50 !important;
+    color: white;
+}
+
+.errado {
+    background: #f44336 !important;
+    color: white;
+}
+
+.explicacao {
+    margin-top: 15px;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+button {
+    background: #4da6ff;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #1e88e5;
+    transform: scale(1.05);
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}

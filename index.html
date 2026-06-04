@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>EcoValley</title>
+
+    <!-- 🌟 FONTE -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- 🌱 MENU -->
+<div id="menu">
+    <h1>🌱 EcoValley</h1>
+
+    <p>Construa sua fazenda sustentável tomando decisões inteligentes e aprenda sobre agricultura responsável.</p>
+
+    <button onclick="jogar()">Entrar</button>
+</div>
+
+<!-- 🗺️ MAPA -->
+<div id="jogo">
+
+    <h1>🌾 Mapa da Fazenda</h1>
+
+    <div id="painel">
+        <p>💰 Dinheiro: <span id="dinheiro">100</span></p>
+        <p>🌱 Sustentabilidade: <span id="sustentabilidade">50</span></p>
+        <p>🌽 Agricultura: <span id="agricultura">50</span></p>
+        <p>🐄 Pecuária: <span id="pecuaria">50</span></p>
+    </div>
+
+    <div class="mapa">
+
+        <div class="area" onclick="abrirPlantacao()">
+            🌱<br>Plantação
+        </div>
+
+        <div class="area" onclick="abrirAnimais()">
+            🐄<br>Animais
+        </div>
+
+        <div class="area" onclick="abrirLoja()">
+            🏪<br>Loja
+        </div>
+
+        <div class="area" onclick="abrirInventario()">
+            📦<br>Inventário
+        </div>
+
+    </div>
+
+</div>
+
+<!-- 🌱 PLANTAÇÃO -->
+<div id="plantacaoTela" class="telaQuiz">
+    <div class="caixa">
+
+        <h1>🌱 Plantação</h1>
+
+        <p>Qual adubo você irá usar na horta?</p>
+
+        <button class="resposta" onclick="respostaPlantacao(true,this)">
+            🌿 Adubo Orgânico
+        </button>
+
+        <button class="resposta" onclick="respostaPlantacao(false,this)">
+            🧪 Adubo Químico
+        </button>
+
+        <p id="expPlantacao" class="explicacao"></p>
+
+        <button onclick="voltarMapa()">⬅ Voltar</button>
+
+    </div>
+</div>
+
+<!-- 🐄 ANIMAIS -->
+<div id="animaisTela" class="telaQuiz">
+    <div class="caixa">
+
+        <h1>🐄 Manejo Alimentar</h1>
+
+        <p>Como deve ser o manejo alimentar de vacas leiteiras?</p>
+
+        <button class="resposta" onclick="respostaAnimais(true,this)">
+            Equilíbrio entre volumosos e concentrados
+        </button>
+
+        <button class="resposta" onclick="respostaAnimais(false,this)">
+            Desequilíbrio entre volumosos e concentrados
+        </button>
+
+        <p id="expAnimais" class="explicacao"></p>
+
+        <button onclick="voltarMapa()">⬅ Voltar</button>
+
+    </div>
+</div>
+
+<!-- 🏪 LOJA -->
+<div id="lojaTela" class="telaQuiz">
+    <div class="caixa">
+
+        <h1>🏪 Compras da Fazenda</h1>
+
+        <p>Qual decisão é mais sustentável para a propriedade?</p>
+
+        <button class="resposta" onclick="respostaLoja(true,this)">
+            🌿 Comprar bioinsumos orgânicos e sustentáveis
+        </button>
+
+        <button class="resposta" onclick="respostaLoja(false,this)">
+            🧪 Comprar insumos químicos que prejudicam o meio ambiente
+        </button>
+
+        <p id="expLoja" class="explicacao"></p>
+
+        <button onclick="voltarMapa()">⬅ Voltar</button>
+
+    </div>
+</div>
+
+<!-- 📦 INVENTÁRIO -->
+<div id="inventarioTela" class="telaQuiz">
+    <div class="caixa">
+
+        <h1>📦 Inventário</h1>
+
+        <p>Como deseja organizar seu estoque?</p>
+
+        <button class="resposta" onclick="respostaInventario(true,this)">
+            Organizar agora
+        </button>
+
+        <button class="resposta" onclick="respostaInventario(false,this)">
+            Organizar depois
+        </button>
+
+        <p id="expInventario" class="explicacao"></p>
+
+        <button onclick="voltarMapa()">⬅ Voltar</button>
+
+    </div>
+</div>
+
+<!-- 📌 JS -->
+<script src="script.js"></script>
+
+</body>
+</html>
